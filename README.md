@@ -148,3 +148,19 @@
 ## **Day 20:** [Text File Handling](/Part%2020/)
 1. [Notes](/Part%2020/file%20handling.md)
 2. [Video Notes](/Part%2020/file%20handling.py)
+
+## **Day 21:** [Modules and Packages in Python](/Part%2021)
+1. [Notes](/Part%2021/package.md)
+2. [package.py](/Part%2021/package.py)
+3. [Package Calculate](/Part%2021/calculate)
+4. [Module add](/Part%2021/calculate/add.py)
+### Structure of the Project directory
+    
+    ```
+    Part 21/
+    ├── calculate           # Package Name
+    │   ├── add.py          # Module Name
+    │   └── __init__.py     # Initialization file
+    ├── package.py          # main file
+    └── requirement.txt     # Requirements (output of pip freeze)
+    ```
