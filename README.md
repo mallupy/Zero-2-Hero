@@ -172,3 +172,9 @@
 ## **Day 23:** [OOP Properties](/Part%2023)
 1. [Notes](/Part%2023/opps%20properties%20notes.md)
 2. [Video Notes](/Part%2023/oops%20properties.py)
+
+## **Day 24:** [OOP Problems](/Part%2024)
+1. [Bank Account Simulation](/Part%2024/bank%20account.py)
+2. [Employee Details Simulation](/Part%2024/employee.py)
+3. [Person Student Teacher(Inheritance)](/Part%2024/person%20student.py)
+4. [Vector Representation and Operations](/Part%2024/vector%20addition.py)

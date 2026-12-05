@@ -806,7 +806,6 @@ Try implementing the following programs.
 6. What is the purpose of `super()`?
 7. What is method overriding?
 8. What is polymorphism?
-9. What is operator overloading?
 10. Does Python support traditional method overloading?
 11. What is encapsulation?
 12. What is the difference between public, protected, and private naming conventions?
