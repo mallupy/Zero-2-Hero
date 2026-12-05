@@ -168,3 +168,7 @@
 ## **Day 22:** [Object Oriented Programming](/Part%2022)
 1. [Notes](/Part%2022/oops.md)
 2. [Video Notes](/Part%2022/oops.py)
+
+## **Day 23:** [OOP Properties](/Part%2023)
+1. [Notes](/Part%2023/opps%20properties%20notes.md)
+2. [Video Notes](/Part%2023/oops%20properties.py)
